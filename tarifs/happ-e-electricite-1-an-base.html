@@ -8,7 +8,7 @@
     <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="description" content="Grille tarifaire Happ-e Électricité 1 an Base du 1er novembre 2026 : abonnement de 3 à 36 kVA, prix du kWh TTC. Lien vers la grille officielle.">
+    <meta name="description" content="Grille tarifaire Happ-e Électricité 1 an Base du 1er décembre 2026 : abonnement de 3 à 36 kVA, prix du kWh TTC. Lien vers la grille officielle.">
     <meta name="author" content="jcvasselon">
     <title>Électricité 1 an Base Happ-e : prix du kWh 2026 TTC</title>
     <link rel="canonical" href="https://comparateur-abonnements-electricite.fr/tarifs/happ-e-electricite-1-an-base.html">
@@ -31,9 +31,9 @@
                 "@id": "https://comparateur-abonnements-electricite.fr/tarifs/happ-e-electricite-1-an-base.html#webpage",
                 "url": "https://comparateur-abonnements-electricite.fr/tarifs/happ-e-electricite-1-an-base.html",
                 "name": "Électricité 1 an Base Happ-e : prix du kWh 2026 TTC",
-                "description": "Grille tarifaire Happ-e Électricité 1 an Base du 1er novembre 2026 : abonnement de 3 à 36 kVA, prix du kWh TTC. Lien vers la grille officielle.",
+                "description": "Grille tarifaire Happ-e Électricité 1 an Base du 1er décembre 2026 : abonnement de 3 à 36 kVA, prix du kWh TTC. Lien vers la grille officielle.",
                 "inLanguage": "fr-FR",
-                "dateModified": "2026-11-01",
+                "dateModified": "2026-12-01",
                 "isPartOf": {
                     "@id": "https://comparateur-abonnements-electricite.fr/#website"
                 },
@@ -85,7 +85,7 @@
         </div>
     </nav>
 
-    <main class="shell legal-shell tarif-page" data-last-update="2026-11-01">
+    <main class="shell legal-shell tarif-page" data-last-update="2026-12-01">
         <nav aria-label="Fil d’Ariane" class="breadcrumb-nav">
             <ol>
                 <li><a href="../">Accueil</a></li>
@@ -99,6 +99,24 @@
             <p class="tarifs-note">Ces tarifs sont maintenus par la communauté et peuvent ne pas être à jour : vérifiez-les sur le site du fournisseur avant toute décision.</p>
         </header>
 
+        <div class="tarif-history" data-history-url="historique/happ-e-electricite-1-an-base.json" hidden>
+            <label for="grille-date">Grille tarifaire</label>
+            <select id="grille-date" class="form-select" aria-controls="grille-actuelle grille-archivee">
+                <option value="2026-12-01">1er décembre 2026 · Dernière grille</option>
+                <option value="2026-11-01">1er novembre 2026</option>
+            </select>
+        </div>
+        <div id="grille-archivee" hidden>
+            <section class="tarif-meta">
+                <h2 class="tarif-date" id="archive-titre"></h2>
+                <p>La simulation utilise la dernière grille de cette offre.</p>
+                <a href="#grille-2026-12-01" id="archive-retour">Revenir à la dernière grille</a>
+            </section>
+            <p id="archive-statut" role="status"></p>
+            <button type="button" id="archive-reessayer" hidden>Réessayer</button>
+            <div id="archive-prix"></div>
+        </div>
+        <div id="grille-actuelle">
         <section class="tarif-cta" aria-labelledby="tarif-cta-title">
             <h2 id="tarif-cta-title">Combien vous coûterait l’offre Électricité 1 an Base de Happ-e&nbsp;?</h2>
             <p>Importez votre historique de consommation Linky&nbsp;: le simulateur calcule, demi-heure par demi-heure, ce que vous auriez payé avec cette offre et la compare aux autres offres d’électricité suivies.</p>
@@ -108,7 +126,7 @@
         </section>
 
         <section class="tarif-meta" aria-label="Source de la grille">
-            <p class="tarif-date">Grille tarifaire du <time datetime="2026-11-01">1er novembre 2026</time></p>
+            <p class="tarif-date">Grille tarifaire du <time datetime="2026-12-01">1er décembre 2026</time></p>
             <div class="alert alert-warning tarif-stale" role="alert" hidden>Cette grille a plus de 6 mois&nbsp;: les prix ont probablement évolué depuis. Vérifiez-les sur le site du fournisseur avant toute décision.</div>
             <noscript><p class="tarif-stale-hint">Si cette grille a plus de 6 mois, les prix ont probablement évolué&nbsp;: vérifiez-les sur le site du fournisseur.</p></noscript>
             <ul class="tarif-links">
@@ -119,31 +137,33 @@
 
         <section class="tarif-section">
             <h2>Abonnement</h2>
+            <p class="tarif-reference">Évolution depuis la grille du 1er novembre 2026.</p>
             <table class="table tarif-table">
                 <caption class="visually-hidden">Abonnement TTC par puissance souscrite</caption>
                 <thead><tr><th scope="col">Puissance</th><th scope="col">€ TTC / mois</th><th scope="col">€ TTC / an</th></tr></thead>
                 <tbody>
-                    <tr><th scope="row">3 kVA</th><td data-label="€ TTC / mois">12,2083</td><td data-label="€ TTC / an">146,50</td></tr>
-                    <tr><th scope="row">6 kVA</th><td data-label="€ TTC / mois">16,145</td><td data-label="€ TTC / an">193,74</td></tr>
-                    <tr><th scope="row">9 kVA</th><td data-label="€ TTC / mois">20,0808</td><td data-label="€ TTC / an">240,97</td></tr>
-                    <tr><th scope="row">12 kVA</th><td data-label="€ TTC / mois">24,0175</td><td data-label="€ TTC / an">288,21</td></tr>
-                    <tr><th scope="row">15 kVA</th><td data-label="€ TTC / mois">27,9542</td><td data-label="€ TTC / an">335,45</td></tr>
-                    <tr><th scope="row">18 kVA</th><td data-label="€ TTC / mois">31,89</td><td data-label="€ TTC / an">382,68</td></tr>
-                    <tr><th scope="row">24 kVA</th><td data-label="€ TTC / mois">39,7633</td><td data-label="€ TTC / an">477,16</td></tr>
-                    <tr><th scope="row">30 kVA</th><td data-label="€ TTC / mois">47,6358</td><td data-label="€ TTC / an">571,63</td></tr>
-                    <tr><th scope="row">36 kVA</th><td data-label="€ TTC / mois">55,5092</td><td data-label="€ TTC / an">666,11</td></tr>
+                    <tr><th scope="row">3 kVA</th><td data-label="€ TTC / mois">12,2083<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">146,50<small class="tarif-change">Inchangé</small></td></tr>
+                    <tr><th scope="row">6 kVA</th><td data-label="€ TTC / mois">16,145<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">193,74<small class="tarif-change">Inchangé</small></td></tr>
+                    <tr><th scope="row">9 kVA</th><td data-label="€ TTC / mois">20,0808<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">240,97<small class="tarif-change">Inchangé</small></td></tr>
+                    <tr><th scope="row">12 kVA</th><td data-label="€ TTC / mois">24,0175<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">288,21<small class="tarif-change">Inchangé</small></td></tr>
+                    <tr><th scope="row">15 kVA</th><td data-label="€ TTC / mois">27,9542<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">335,45<small class="tarif-change">Inchangé</small></td></tr>
+                    <tr><th scope="row">18 kVA</th><td data-label="€ TTC / mois">31,89<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">382,68<small class="tarif-change">Inchangé</small></td></tr>
+                    <tr><th scope="row">24 kVA</th><td data-label="€ TTC / mois">39,7633<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">477,16<small class="tarif-change">Inchangé</small></td></tr>
+                    <tr><th scope="row">30 kVA</th><td data-label="€ TTC / mois">47,6358<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">571,63<small class="tarif-change">Inchangé</small></td></tr>
+                    <tr><th scope="row">36 kVA</th><td data-label="€ TTC / mois">55,5092<small class="tarif-change">Inchangé</small></td><td data-label="€ TTC / an">666,11<small class="tarif-change">Inchangé</small></td></tr>
                 </tbody>
             </table>
         </section>
 
         <section class="tarif-section">
             <h2>Prix du kWh</h2>
+            <p class="tarif-reference">Évolution depuis la grille du 1er novembre 2026.</p>
             <p class="tarif-unit">Prix TTC en centimes d’euro par kWh.</p>
             <table class="table tarif-table">
                 <caption class="visually-hidden">Prix du kWh TTC en centimes d’euro</caption>
                 <thead><tr><th scope="col">Période</th><th scope="col">Prix du kWh</th></tr></thead>
                 <tbody>
-                    <tr><th scope="row">Tous les jours</th><td data-label="Prix du kWh">26,93</td></tr>
+                    <tr><th scope="row">Tous les jours</th><td data-label="Prix du kWh">29,204<small class="tarif-change tarif-rise">+8,44 %</small></td></tr>
                 </tbody>
             </table>
         </section>
@@ -155,6 +175,7 @@
             </ul>
         </section>
         <p class="tarif-footer-cta"><a class="btn btn-success tarif-cta-btn" href="../#simulateur">Simuler cette offre avec ma consommation Linky<svg class="icon icon-arrow-right ms-2" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></p>
+        </div>
 
         <section class="tarif-section" aria-labelledby="autres-offres">
             <h2 id="autres-offres">Autres offres du même fournisseur</h2>

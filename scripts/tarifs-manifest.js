@@ -108,7 +108,6 @@ export const TARIF_SCRIPTS = [
     "scripts/tarifs/mint/smartGreen.js",
     "scripts/tarifs/octopus/go.js",
     "scripts/tarifs/symphonics/heuresCreuses.js",
-    "scripts/tarifs/ohm/classique.js",
     "scripts/tarifs/energiedici/energieBleue.js",
     "scripts/tarifs/plenitude/plenifix2Ans.js",
     "scripts/tarifs/total/heuresEcoPlus.js",

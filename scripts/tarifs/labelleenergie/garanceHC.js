@@ -1,19 +1,19 @@
 defineTarif({
     name: "La Belle Energie - Garance HC",
     offer_type: "Marché",
-    lastUpdate: "2026-11-01",
+    lastUpdate: "2026-11-24",
     isCommunity: true,
     subscription_url: "https://labellenergie.fr/offre-electricite-verte/",
     price_url: "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     subscriptions: {
-        6: 20.87,
-        9: 25.17,
-        12: 29.14,
-        15: 32.87,
-        18: 36.71,
-        24: 44.89,
-        30: 52.41,
-        36: 60
+        6: 24.26,
+        9: 28.56,
+        12: 32.53,
+        15: 36.26,
+        18: 40.1,
+        24: 48.28,
+        30: 55.8,
+        36: 63.39
     },
     dayTypes: { bleu: { HP: 21.42, HC: 15.89 } },
     dayRule: { type: "constant", dayType: "bleu" },

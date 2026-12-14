@@ -1,9 +1,9 @@
 defineTarif({
     name: "Plenitude - Plenifix 1 an - Base",
     offer_type: "Marché",
-    lastUpdate: "2026-11-03",
+    lastUpdate: "2026-12-01",
     isCommunity: true,
-    subscriptionRule: { kind: "expired", reason: "Fin de souscription à cette grille le 01/12/2026 (non inclus)", endDate: "2026-12-01", endInclusive: false },
+    subscriptionRule: { kind: "expired", reason: "Fin de souscription à cette grille le 05/01/2027 (non inclus)", endDate: "2027-01-05", endInclusive: false },
     subscription_url: "https://www.eniplenitude.fr/offres-electricite",
     price_url: "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-plenifix-1-an/offre-plenifix_1an_elec.pdf",
     subscriptions: {
@@ -19,7 +19,7 @@ defineTarif({
     },
     dayTypes: {
         bleu: {
-            price: 19.85
+            price: 20.497
         }
     },
     dayRule: {
@@ -29,12 +29,12 @@ defineTarif({
     priceOverrides: {
         3: {
             bleu: {
-                price: 20.006
+                price: 20.659
             }
         },
         6: {
             bleu: {
-                price: 20.006
+                price: 20.659
             }
         }
     }
@@ -43,13 +43,12 @@ defineTarif({
 defineTarif({
     name: "Plenitude - Plenifix 1 an - HP/HC",
     offer_type: "Marché",
-    lastUpdate: "2026-11-03",
+    lastUpdate: "2026-12-01",
     isCommunity: true,
-    subscriptionRule: { kind: "expired", reason: "Fin de souscription à cette grille le 01/12/2026 (non inclus)", endDate: "2026-12-01", endInclusive: false },
+    subscriptionRule: { kind: "expired", reason: "Fin de souscription à cette grille le 05/01/2027 (non inclus)", endDate: "2027-01-05", endInclusive: false },
     subscription_url: "https://www.eniplenitude.fr/offres-electricite",
     price_url: "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-plenifix-1-an/offre-plenifix_1an_elec.pdf",
     subscriptions: {
-        3: 14.53,
         6: 18.2625,
         9: 22.28333333,
         12: 26.16083333,
@@ -61,8 +60,8 @@ defineTarif({
     },
     dayTypes: {
         bleu: {
-            HP: 21.422,
-            HC: 15.89
+            HP: 22.133,
+            HC: 16.379
         }
     },
     dayRule: {

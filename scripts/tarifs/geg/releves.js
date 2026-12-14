@@ -197,7 +197,7 @@ defineTarif({
     lastUpdate: "2026-08-01",
     isCommunity: true,
     subscription_url: "https://www.geg.fr/tarif-reglemente-de-vente-d-electricite/",
-    price_url: "https://www.geg.fr/Medias/tarifs/Grille-tarifaire-Mon%20Offre%20Tarif%20R%C3%A9glement%C3%A9e%20Bleue%20PART0826.pdf",
+    price_url: "https://www.geg.fr/Medias/content-editor/Tarif%20Part/2026/Aout/Grille-tarifaire-Mes%20Offres%20Tarifs%20R%C3%A9glement%C3%A9es%20Bleues-PART08.26.pdf",
     subscriptions: {
         3: 12.15,
         6: 15.9,
@@ -239,17 +239,17 @@ defineTarif({
     lastUpdate: "2026-08-01",
     isCommunity: true,
     subscription_url: "https://www.geg.fr/tarif-reglemente-de-vente-d-electricite/",
-    price_url: "https://www.geg.fr/Medias/tarifs/Grille-tarifaire-Mon%20Offre%20Tarif%20R%C3%A9glement%C3%A9e%20Bleue%20PART0826.pdf",
+    price_url: "https://www.geg.fr/Medias/content-editor/Tarif%20Part/2026/Aout/Grille-tarifaire-Mes%20Offres%20Tarifs%20R%C3%A9glement%C3%A9es%20Bleues-PART08.26.pdf",
     subscriptions: {
-        3: 12.22,
-        6: 16.05,
-        9: 20.16,
-        12: 24.13,
-        15: 27.86,
-        18: 31.7,
-        24: 39.84,
-        30: 47.4,
-        36: 54.99
+        3: 12.15,
+        6: 15.9,
+        9: 19.99,
+        12: 23.9,
+        15: 27.55,
+        18: 31.32,
+        24: 39.43,
+        30: 46.79,
+        36: 54.23
     },
     dayTypes: {
         bleu: {

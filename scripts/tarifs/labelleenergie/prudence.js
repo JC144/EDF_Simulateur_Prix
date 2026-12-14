@@ -1,20 +1,20 @@
 defineTarif({
     name: "La Belle Energie - Prudence",
     offer_type: "Marché",
-    lastUpdate: "2026-11-01",
+    lastUpdate: "2026-11-24",
     isCommunity: true,
     subscription_url: "https://labellenergie.fr/offre-electricite-verte/",
     price_url: "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     subscriptions: {
-        3: 12.13,
-        6: 15.86,
-        9: 19.88,
-        12: 23.76,
-        15: 27.4,
-        18: 31.14,
-        24: 39.14,
-        30: 46.47,
-        36: 53.88
+        3: 15.73,
+        6: 19.46,
+        9: 23.48,
+        12: 27.36,
+        15: 31,
+        18: 34.74,
+        24: 42.74,
+        30: 50.07,
+        36: 57.48
     },
     dayTypes: { bleu: { price: 19.85 } },
     priceOverrides: {

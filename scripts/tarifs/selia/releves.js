@@ -2,10 +2,10 @@ defineTarif({
     name: "Sélia - Mon Contrat Élec Vert Fixe (Deux-Sèvres) - Base",
     eligibility: "La fourniture dépend de la commune de résidence dans les Deux-Sèvres.",
     offer_type: "Marché",
-    lastUpdate: "2026-11-02",
+    lastUpdate: "2026-11-30",
     isCommunity: true,
     subscription_url: "https://www.selia-energies.fr/offre-elec-vert-fixe/",
-    price_url: "https://www.selia-energies.fr/wp-content/uploads/2026/11/D-R14-SELIA-SU-25-D-Grille-tarifaire-MCE-vert-fixe.pdf",
+    price_url: "https://www.selia-energies.fr/wp-content/uploads/2026/12/D-R14-SELIA-SU-25-D-Grille-tarifaire-MCE-vert-fixe-30112026.pdf",
     subscriptions: {
         3: 12.13,
         6: 15.86,
@@ -19,7 +19,7 @@ defineTarif({
     },
     dayTypes: {
         bleu: {
-            price: 31.17
+            price: 29.88
         }
     },
     dayRule: {
@@ -29,12 +29,12 @@ defineTarif({
     priceOverrides: {
         3: {
             bleu: {
-                price: 31.44
+                price: 30.13
             }
         },
         6: {
             bleu: {
-                price: 31.44
+                price: 30.13
             }
         }
     }
@@ -44,10 +44,10 @@ defineTarif({
     name: "Sélia - Mon Contrat Élec Vert Fixe (Deux-Sèvres) - HP/HC",
     eligibility: "La fourniture dépend de la commune de résidence dans les Deux-Sèvres.",
     offer_type: "Marché",
-    lastUpdate: "2026-11-02",
+    lastUpdate: "2026-11-30",
     isCommunity: true,
     subscription_url: "https://www.selia-energies.fr/offre-elec-vert-fixe/",
-    price_url: "https://www.selia-energies.fr/wp-content/uploads/2026/11/D-R14-SELIA-SU-25-D-Grille-tarifaire-MCE-vert-fixe.pdf",
+    price_url: "https://www.selia-energies.fr/wp-content/uploads/2026/12/D-R14-SELIA-SU-25-D-Grille-tarifaire-MCE-vert-fixe-30112026.pdf",
     subscriptions: {
         6: 16.05,
         9: 20.16,
@@ -60,8 +60,8 @@ defineTarif({
     },
     dayTypes: {
         bleu: {
-            HP: 33.85,
-            HC: 24.44
+            HP: 32.43,
+            HC: 23.46
         }
     },
     dayRule: {

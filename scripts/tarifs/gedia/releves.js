@@ -2,7 +2,7 @@ defineTarif({
     name: "Gedia - All Inclusive Électricité - Base",
     eligibility: "La proposition de prix est valable une journée. Vérifiez la date de votre proposition.",
     offer_type: "Marché",
-    lastUpdate: "2026-11-23",
+    lastUpdate: "2026-12-14",
     isCommunity: true,
     subscription_url: "https://www.gedia-energies.com/offre/all-inclusive-electricite-fixe",
     price_url: "https://www.gedia-energies.com/api/documents/all-inclusive-electricite-fixe/grille-tarifaire",
@@ -19,7 +19,7 @@ defineTarif({
     },
     dayTypes: {
         bleu: {
-            price: 26.321
+            price: 26.563
         }
     },
     dayRule: {
@@ -29,12 +29,12 @@ defineTarif({
     priceOverrides: {
         3: {
             bleu: {
-                price: 26.539
+                price: 26.784
             }
         },
         6: {
             bleu: {
-                price: 26.539
+                price: 26.784
             }
         }
     }
@@ -44,7 +44,7 @@ defineTarif({
     name: "Gedia - All Inclusive Électricité - HP/HC",
     eligibility: "La proposition de prix est valable une journée. Vérifiez la date de votre proposition.",
     offer_type: "Marché",
-    lastUpdate: "2026-11-23",
+    lastUpdate: "2026-12-14",
     isCommunity: true,
     subscription_url: "https://www.gedia-energies.com/offre/all-inclusive-electricite-fixe",
     price_url: "https://www.gedia-energies.com/api/documents/all-inclusive-electricite-fixe/grille-tarifaire",
@@ -60,8 +60,8 @@ defineTarif({
     },
     dayTypes: {
         bleu: {
-            HP: 28.522,
-            HC: 20.777
+            HP: 28.788,
+            HC: 20.96
         }
     },
     dayRule: {

@@ -3,7 +3,7 @@ import { pageToText } from '../lib/pdf-text.mjs';
 import { findFrDate } from '../lib/dates.mjs';
 import { discoverPdf } from '../lib/catalog-link.mjs';
 
-export const discoverUrl = () => discoverPdf('https://www.selia-energies.fr/offre-elec-vert-fixe/', /Grille-tarifaire-MCE-vert-fixe\.pdf$/i);
+export const discoverUrl = () => discoverPdf('https://www.selia-energies.fr/offre-elec-vert-fixe/', /Grille-tarifaire-MCE-vert-fixe(?:-\d{8})?\.pdf$/i);
 
 export function parse(doc) {
     const page = doc.pages[0];

@@ -41,7 +41,7 @@ const SCRIPTS = [
 // lib/report.mjs. Les sources non gérées restent dans le rapport détaillé.
 const WARNING_PATTERNS = [
     /^ATTENTION : .*tarifs-manifest\.js/, // spot-update : nouvelle année à brancher dans le manifeste
-    /^\[(INTERVENTION MANUELLE REQUISE|PARSER MANQUANT|ERREUR RESEAU|ERREUR PARSING|VALEUR INTROUVABLE \(patch refuse\)|OFFRE INTROUVABLE)\]/,
+    /^\[(INTERVENTION MANUELLE REQUISE|PARSER MANQUANT|ERREUR RESEAU|ERREUR PARSING|VALEUR INTROUVABLE \(patch refuse\)|OFFRE INTROUVABLE|GRILLE INTROUVABLE)\]/,
 ];
 
 main().catch(error => {

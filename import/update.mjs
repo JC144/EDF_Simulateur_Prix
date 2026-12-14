@@ -38,7 +38,7 @@ const { values: opts } = parseArgs({
 });
 
 const today = new Date().toISOString().slice(0, 10);
-const subscriptionDate = todayInParis();
+const parisDate = todayInParis();
 
 function filterDefs(defs) {
     let filtered = defs;
@@ -118,8 +118,12 @@ async function processUrl(url, urlDefs, manifest, report, appliedDates) {
         try {
             url = await resolved.parser.discoverUrl(url);
         } catch (err) {
-            if (err.code === 'GRID_NOT_LISTED') report.flagOffers(offerNames, err.page, 'Grille absente du catalogue du fournisseur');
-            report.add(url, 'network-error', err.message);
+            if (err.code === 'GRID_NOT_LISTED') {
+                report.flagOffers(offerNames, err.page, 'Grille absente du catalogue du fournisseur');
+                report.add(url, 'grid-missing', err.message);
+            } else {
+                report.add(url, 'network-error', err.message);
+            }
             return;
         }
     }
@@ -208,7 +212,7 @@ async function processUrl(url, urlDefs, manifest, report, appliedDates) {
             for (const { names, ...restriction } of rules) {
                 const selected = names.filter(name => offerNames.includes(name));
                 for (const name of selected) rulesByName.set(name, restriction);
-                if (isSubscriptionDisabled(restriction, subscriptionDate)) report.flagOffers(selected, url, restriction.reason, restriction.kind);
+                if (isSubscriptionDisabled(restriction, parisDate)) report.flagOffers(selected, url, restriction.reason, restriction.kind);
             }
             for (const def of urlDefs) {
                 const next = rulesByName.get(def.name);
@@ -224,6 +228,12 @@ async function processUrl(url, urlDefs, manifest, report, appliedDates) {
         if (!unchanged) parsed = resolved.parser.parse(doc, url);
     } catch (err) {
         report.add(url, 'parse-error', err.message);
+        return;
+    }
+
+    // Ne pas mémoriser l'empreinte comme appliquée avant la date de la grille.
+    if (resolved.parser.deferUntilGridDate && parsed?.gridDate > parisDate) {
+        report.add(url, 'deferred', `Import à partir du ${parsed.gridDate} — ${names}`);
         return;
     }
 

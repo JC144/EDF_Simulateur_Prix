@@ -3898,70 +3898,70 @@
   {
     "name": "La Belle Energie - Constance",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 15.63,
+        "abonnement": 18.13,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 19.37,
+        "abonnement": 21.86,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 23.39,
+        "abonnement": 25.88,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 27.27,
+        "abonnement": 29.76,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 30.9,
+        "abonnement": 33.4,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 34.65,
+        "abonnement": 37.14,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 42.64,
+        "abonnement": 45.14,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 49.97,
+        "abonnement": 52.47,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 57.38,
+        "abonnement": 59.88,
         "bleu": {
           "prixKwhHC": 19.85
         }
@@ -3986,14 +3986,14 @@
   {
     "name": "La Belle Energie - Constance HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 19.37,
+        "abonnement": 21.86,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4001,7 +4001,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 23.67,
+        "abonnement": 26.16,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4009,7 +4009,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 27.64,
+        "abonnement": 30.13,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4017,7 +4017,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 31.37,
+        "abonnement": 33.86,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4025,7 +4025,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 35.21,
+        "abonnement": 37.7,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4033,7 +4033,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 43.39,
+        "abonnement": 45.88,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4041,7 +4041,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 50.91,
+        "abonnement": 53.4,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4049,7 +4049,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 58.5,
+        "abonnement": 60.99,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4085,70 +4085,70 @@
   {
     "name": "La Belle Energie - Garance",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 17.13,
+        "abonnement": 20.53,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 20.87,
+        "abonnement": 24.26,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 24.89,
+        "abonnement": 28.28,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 28.77,
+        "abonnement": 32.16,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 32.4,
+        "abonnement": 35.8,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 36.15,
+        "abonnement": 39.54,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 44.14,
+        "abonnement": 47.54,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 51.47,
+        "abonnement": 54.87,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 58.88,
+        "abonnement": 62.28,
         "bleu": {
           "prixKwhHC": 19.85
         }
@@ -4173,14 +4173,14 @@
   {
     "name": "La Belle Energie - Garance HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 20.87,
+        "abonnement": 24.26,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4188,7 +4188,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 25.17,
+        "abonnement": 28.56,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4196,7 +4196,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 29.14,
+        "abonnement": 32.53,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4204,7 +4204,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 32.87,
+        "abonnement": 36.26,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4212,7 +4212,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 36.71,
+        "abonnement": 40.1,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4220,7 +4220,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 44.89,
+        "abonnement": 48.28,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4228,7 +4228,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 52.41,
+        "abonnement": 55.8,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4236,7 +4236,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 60,
+        "abonnement": 63.39,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4272,70 +4272,70 @@
   {
     "name": "La Belle Energie - Prudence",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 12.13,
+        "abonnement": 15.73,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 15.86,
+        "abonnement": 19.46,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 19.88,
+        "abonnement": 23.48,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 23.76,
+        "abonnement": 27.36,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 27.4,
+        "abonnement": 31,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 31.14,
+        "abonnement": 34.74,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 39.14,
+        "abonnement": 42.74,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 46.47,
+        "abonnement": 50.07,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 53.88,
+        "abonnement": 57.48,
         "bleu": {
           "prixKwhHC": 19.85
         }
@@ -4360,14 +4360,14 @@
   {
     "name": "La Belle Energie - Prudence HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 15.86,
+        "abonnement": 19.46,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4375,7 +4375,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 20.16,
+        "abonnement": 23.76,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4383,7 +4383,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 24.13,
+        "abonnement": 27.73,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4391,7 +4391,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 27.86,
+        "abonnement": 31.46,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4399,7 +4399,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 31.7,
+        "abonnement": 35.3,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4407,7 +4407,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 39.88,
+        "abonnement": 43.48,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4415,7 +4415,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 47.4,
+        "abonnement": 51,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -4423,7 +4423,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 54.99,
+        "abonnement": 58.59,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -7003,247 +7003,247 @@
   {
     "name": "Dyneff - Contrat+ Électricité - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-08-01",
+    "lastUpdate": "2026-11-25",
     "isCommunity": true,
     "subscription_url": "https://www.dyneff-elec-gaz.fr/particulier/offres-electricite-gaz-particuliers/",
-    "price_url": "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_BASE_260801.pdf",
+    "price_url": "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_JAN27_BASE_270101-1.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 12.03,
+        "abonnement": 12.13,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 4,
-        "abonnement": 12.03,
+        "abonnement": 12.13,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 5,
-        "abonnement": 12.03,
+        "abonnement": 12.13,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 6,
-        "abonnement": 15.65,
+        "abonnement": 15.86,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 7,
-        "abonnement": 15.65,
+        "abonnement": 15.86,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 8,
-        "abonnement": 15.65,
+        "abonnement": 15.86,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 9,
-        "abonnement": 19.56,
+        "abonnement": 19.88,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 10,
-        "abonnement": 19.56,
+        "abonnement": 19.88,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 11,
-        "abonnement": 19.56,
+        "abonnement": 19.88,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 12,
-        "abonnement": 23.32,
+        "abonnement": 23.76,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 13,
-        "abonnement": 23.32,
+        "abonnement": 23.76,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 14,
-        "abonnement": 23.32,
+        "abonnement": 23.76,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 15,
-        "abonnement": 26.84,
+        "abonnement": 27.4,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 16,
-        "abonnement": 26.84,
+        "abonnement": 27.4,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 17,
-        "abonnement": 26.84,
+        "abonnement": 27.4,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 18,
-        "abonnement": 30.49,
+        "abonnement": 31.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 19,
-        "abonnement": 30.49,
+        "abonnement": 31.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 20,
-        "abonnement": 30.49,
+        "abonnement": 31.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 21,
-        "abonnement": 30.49,
+        "abonnement": 31.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 22,
-        "abonnement": 30.49,
+        "abonnement": 31.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 23,
-        "abonnement": 30.49,
+        "abonnement": 31.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 24,
-        "abonnement": 38.24,
+        "abonnement": 39.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 25,
-        "abonnement": 38.24,
+        "abonnement": 39.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 26,
-        "abonnement": 38.24,
+        "abonnement": 39.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 27,
-        "abonnement": 38.24,
+        "abonnement": 39.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 28,
-        "abonnement": 38.24,
+        "abonnement": 39.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 29,
-        "abonnement": 38.24,
+        "abonnement": 39.14,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 30,
-        "abonnement": 45.37,
+        "abonnement": 46.47,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 31,
-        "abonnement": 45.37,
+        "abonnement": 46.47,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 32,
-        "abonnement": 45.37,
+        "abonnement": 46.47,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 33,
-        "abonnement": 45.37,
+        "abonnement": 46.47,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 34,
-        "abonnement": 45.37,
+        "abonnement": 46.47,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 35,
-        "abonnement": 45.37,
+        "abonnement": 46.47,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       },
       {
         "puissance": 36,
-        "abonnement": 52.54,
+        "abonnement": 53.88,
         "bleu": {
-          "prixKwhHC": 19.069
+          "prixKwhHC": 21.132
         }
       }
     ],
@@ -7266,257 +7266,257 @@
   {
     "name": "Dyneff - Contrat+ Électricité - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-08-01",
+    "lastUpdate": "2026-11-25",
     "isCommunity": true,
     "subscription_url": "https://www.dyneff-elec-gaz.fr/particulier/offres-electricite-gaz-particuliers/",
-    "price_url": "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_HPHC_260801.pdf",
+    "price_url": "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_JAN27_HPHC_270101-1.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 15.65,
+        "abonnement": 15.8,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 7,
-        "abonnement": 15.65,
+        "abonnement": 15.8,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 8,
-        "abonnement": 15.65,
+        "abonnement": 15.8,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 9,
-        "abonnement": 19.56,
+        "abonnement": 19.7,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 10,
-        "abonnement": 19.56,
+        "abonnement": 19.7,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 11,
-        "abonnement": 19.56,
+        "abonnement": 19.7,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 12,
-        "abonnement": 23.32,
+        "abonnement": 23.5,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 13,
-        "abonnement": 23.32,
+        "abonnement": 23.5,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 14,
-        "abonnement": 23.32,
+        "abonnement": 23.5,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 15,
-        "abonnement": 26.84,
+        "abonnement": 27.01,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 16,
-        "abonnement": 26.84,
+        "abonnement": 27.01,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 17,
-        "abonnement": 26.84,
+        "abonnement": 27.01,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 18,
-        "abonnement": 30.49,
+        "abonnement": 30.69,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 19,
-        "abonnement": 30.49,
+        "abonnement": 30.69,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 20,
-        "abonnement": 30.49,
+        "abonnement": 30.69,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 21,
-        "abonnement": 30.49,
+        "abonnement": 30.69,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 22,
-        "abonnement": 30.49,
+        "abonnement": 30.69,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 23,
-        "abonnement": 30.49,
+        "abonnement": 30.69,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 24,
-        "abonnement": 38.24,
+        "abonnement": 38.21,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 25,
-        "abonnement": 38.24,
+        "abonnement": 38.21,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 26,
-        "abonnement": 38.24,
+        "abonnement": 38.21,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 27,
-        "abonnement": 38.24,
+        "abonnement": 38.21,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 28,
-        "abonnement": 38.24,
+        "abonnement": 38.21,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 29,
-        "abonnement": 38.24,
+        "abonnement": 38.21,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 30,
-        "abonnement": 45.37,
+        "abonnement": 45.82,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 31,
-        "abonnement": 45.37,
+        "abonnement": 45.82,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 32,
-        "abonnement": 45.37,
+        "abonnement": 45.82,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 33,
-        "abonnement": 45.37,
+        "abonnement": 45.82,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 34,
-        "abonnement": 45.37,
+        "abonnement": 45.82,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 35,
-        "abonnement": 45.37,
+        "abonnement": 45.82,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       },
       {
         "puissance": 36,
-        "abonnement": 52.54,
+        "abonnement": 53.76,
         "bleu": {
-          "prixKwhHP": 19.649,
-          "prixKwhHC": 16.034
+          "prixKwhHP": 22.31,
+          "prixKwhHC": 16.3
         }
       }
     ],
@@ -8297,7 +8297,7 @@
   {
     "name": "Gedia - All Inclusive Électricité - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-23",
+    "lastUpdate": "2026-12-14",
     "isCommunity": true,
     "subscription_url": "https://www.gedia-energies.com/offre/all-inclusive-electricite-fixe",
     "price_url": "https://www.gedia-energies.com/api/documents/all-inclusive-electricite-fixe/grille-tarifaire",
@@ -8306,63 +8306,63 @@
         "puissance": 3,
         "abonnement": 12.13,
         "bleu": {
-          "prixKwhHC": 26.539
+          "prixKwhHC": 26.784
         }
       },
       {
         "puissance": 6,
         "abonnement": 15.86333333,
         "bleu": {
-          "prixKwhHC": 26.539
+          "prixKwhHC": 26.784
         }
       },
       {
         "puissance": 9,
         "abonnement": 19.88416667,
         "bleu": {
-          "prixKwhHC": 26.321
+          "prixKwhHC": 26.563
         }
       },
       {
         "puissance": 12,
         "abonnement": 23.76083333,
         "bleu": {
-          "prixKwhHC": 26.321
+          "prixKwhHC": 26.563
         }
       },
       {
         "puissance": 15,
         "abonnement": 27.39833333,
         "bleu": {
-          "prixKwhHC": 26.321
+          "prixKwhHC": 26.563
         }
       },
       {
         "puissance": 18,
         "abonnement": 31.1425,
         "bleu": {
-          "prixKwhHC": 26.321
+          "prixKwhHC": 26.563
         }
       },
       {
         "puissance": 24,
         "abonnement": 39.13666667,
         "bleu": {
-          "prixKwhHC": 26.321
+          "prixKwhHC": 26.563
         }
       },
       {
         "puissance": 30,
         "abonnement": 46.47083333,
         "bleu": {
-          "prixKwhHC": 26.321
+          "prixKwhHC": 26.563
         }
       },
       {
         "puissance": 36,
         "abonnement": 53.87666667,
         "bleu": {
-          "prixKwhHC": 26.321
+          "prixKwhHC": 26.563
         }
       }
     ],
@@ -8385,7 +8385,7 @@
   {
     "name": "Gedia - All Inclusive Électricité - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-23",
+    "lastUpdate": "2026-12-14",
     "isCommunity": true,
     "subscription_url": "https://www.gedia-energies.com/offre/all-inclusive-electricite-fixe",
     "price_url": "https://www.gedia-energies.com/api/documents/all-inclusive-electricite-fixe/grille-tarifaire",
@@ -8394,64 +8394,64 @@
         "puissance": 6,
         "abonnement": 15.86333333,
         "bleu": {
-          "prixKwhHP": 28.522,
-          "prixKwhHC": 20.777
+          "prixKwhHP": 28.788,
+          "prixKwhHC": 20.96
         }
       },
       {
         "puissance": 9,
         "abonnement": 19.88416667,
         "bleu": {
-          "prixKwhHP": 28.522,
-          "prixKwhHC": 20.777
+          "prixKwhHP": 28.788,
+          "prixKwhHC": 20.96
         }
       },
       {
         "puissance": 12,
         "abonnement": 23.76083333,
         "bleu": {
-          "prixKwhHP": 28.522,
-          "prixKwhHC": 20.777
+          "prixKwhHP": 28.788,
+          "prixKwhHC": 20.96
         }
       },
       {
         "puissance": 15,
         "abonnement": 27.39833333,
         "bleu": {
-          "prixKwhHP": 28.522,
-          "prixKwhHC": 20.777
+          "prixKwhHP": 28.788,
+          "prixKwhHC": 20.96
         }
       },
       {
         "puissance": 18,
         "abonnement": 31.1425,
         "bleu": {
-          "prixKwhHP": 28.522,
-          "prixKwhHC": 20.777
+          "prixKwhHP": 28.788,
+          "prixKwhHC": 20.96
         }
       },
       {
         "puissance": 24,
         "abonnement": 39.13666667,
         "bleu": {
-          "prixKwhHP": 28.522,
-          "prixKwhHC": 20.777
+          "prixKwhHP": 28.788,
+          "prixKwhHC": 20.96
         }
       },
       {
         "puissance": 30,
         "abonnement": 46.47083333,
         "bleu": {
-          "prixKwhHP": 28.522,
-          "prixKwhHC": 20.777
+          "prixKwhHP": 28.788,
+          "prixKwhHC": 20.96
         }
       },
       {
         "puissance": 36,
         "abonnement": 53.87666667,
         "bleu": {
-          "prixKwhHP": 28.522,
-          "prixKwhHC": 20.777
+          "prixKwhHP": 28.788,
+          "prixKwhHC": 20.96
         }
       }
     ],
@@ -8798,7 +8798,7 @@
     "lastUpdate": "2026-08-01",
     "isCommunity": true,
     "subscription_url": "https://www.geg.fr/tarif-reglemente-de-vente-d-electricite/",
-    "price_url": "https://www.geg.fr/Medias/tarifs/Grille-tarifaire-Mon%20Offre%20Tarif%20R%C3%A9glement%C3%A9e%20Bleue%20PART0826.pdf",
+    "price_url": "https://www.geg.fr/Medias/content-editor/Tarif%20Part/2026/Aout/Grille-tarifaire-Mes%20Offres%20Tarifs%20R%C3%A9glement%C3%A9es%20Bleues-PART08.26.pdf",
     "prices": [
       {
         "puissance": 3,
@@ -8886,11 +8886,11 @@
     "lastUpdate": "2026-08-01",
     "isCommunity": true,
     "subscription_url": "https://www.geg.fr/tarif-reglemente-de-vente-d-electricite/",
-    "price_url": "https://www.geg.fr/Medias/tarifs/Grille-tarifaire-Mon%20Offre%20Tarif%20R%C3%A9glement%C3%A9e%20Bleue%20PART0826.pdf",
+    "price_url": "https://www.geg.fr/Medias/content-editor/Tarif%20Part/2026/Aout/Grille-tarifaire-Mes%20Offres%20Tarifs%20R%C3%A9glement%C3%A9es%20Bleues-PART08.26.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 12.22,
+        "abonnement": 12.15,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8898,7 +8898,7 @@
       },
       {
         "puissance": 6,
-        "abonnement": 16.05,
+        "abonnement": 15.9,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8906,7 +8906,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 20.16,
+        "abonnement": 19.99,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8914,7 +8914,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 24.13,
+        "abonnement": 23.9,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8922,7 +8922,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 27.86,
+        "abonnement": 27.55,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8930,7 +8930,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 31.7,
+        "abonnement": 31.32,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8938,7 +8938,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 39.84,
+        "abonnement": 39.43,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8946,7 +8946,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 47.4,
+        "abonnement": 46.79,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8954,7 +8954,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 54.99,
+        "abonnement": 54.23,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -8969,7 +8969,7 @@
   {
     "name": "Happ-e - Électricité 1 an - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-12-01",
     "isCommunity": true,
     "subscription_url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/fiche_descriptive_offre_%C3%A9lectricit%C3%A9_fixe_happ-e.pdf",
     "price_url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
@@ -8978,63 +8978,63 @@
         "puissance": 3,
         "abonnement": 12.20833333,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 6,
         "abonnement": 16.145,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 9,
         "abonnement": 20.08083333,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 12,
         "abonnement": 24.0175,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 15,
         "abonnement": 27.95416667,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 18,
         "abonnement": 31.89,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 24,
         "abonnement": 39.76333333,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 30,
         "abonnement": 47.63583333,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 36,
         "abonnement": 55.50916667,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       }
     ],
@@ -9057,7 +9057,7 @@
   {
     "name": "Happ-e - Électricité 1 an - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-12-01",
     "isCommunity": true,
     "subscription_url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/fiche_descriptive_offre_%C3%A9lectricit%C3%A9_fixe_happ-e.pdf",
     "price_url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
@@ -9066,64 +9066,64 @@
         "puissance": 6,
         "abonnement": 17.8625,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 9,
         "abonnement": 22.65833333,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 12,
         "abonnement": 27.45333333,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 15,
         "abonnement": 32.24916667,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 18,
         "abonnement": 37.045,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 24,
         "abonnement": 46.63583333,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 30,
         "abonnement": 56.22666667,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 36,
         "abonnement": 65.8175,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       }
     ],
@@ -9135,72 +9135,72 @@
   {
     "name": "Happ-e - Électricité 1 an VertÉlec+ - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-12-01",
     "isCommunity": true,
     "subscription_url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/fiche_descriptive_offre_%C3%A9lectricit%C3%A9_fixe_happ-e.pdf",
     "price_url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 15.20833333,
+        "abonnement": 15.19833333,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 6,
-        "abonnement": 19.145,
+        "abonnement": 19.135,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 9,
-        "abonnement": 23.08083333,
+        "abonnement": 23.07083333,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 12,
-        "abonnement": 27.0175,
+        "abonnement": 27.0075,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 15,
-        "abonnement": 30.95416667,
+        "abonnement": 30.94416667,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 18,
-        "abonnement": 34.89,
+        "abonnement": 34.88,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 24,
-        "abonnement": 42.76333333,
+        "abonnement": 42.75333333,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 30,
-        "abonnement": 50.63583333,
+        "abonnement": 50.62583333,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       },
       {
         "puissance": 36,
-        "abonnement": 58.50916667,
+        "abonnement": 58.49916667,
         "bleu": {
-          "prixKwhHC": 26.93
+          "prixKwhHC": 29.204
         }
       }
     ],
@@ -9223,73 +9223,73 @@
   {
     "name": "Happ-e - Électricité 1 an VertÉlec+ - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-12-01",
     "isCommunity": true,
     "subscription_url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/fiche_descriptive_offre_%C3%A9lectricit%C3%A9_fixe_happ-e.pdf",
     "price_url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 20.8625,
+        "abonnement": 20.8525,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 9,
-        "abonnement": 25.65833333,
+        "abonnement": 25.64833333,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 12,
-        "abonnement": 30.45333333,
+        "abonnement": 30.44333333,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 15,
-        "abonnement": 35.24916667,
+        "abonnement": 35.23916667,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 18,
-        "abonnement": 40.045,
+        "abonnement": 40.035,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 24,
-        "abonnement": 49.63583333,
+        "abonnement": 49.62583333,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 30,
-        "abonnement": 59.22666667,
+        "abonnement": 59.21666667,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       },
       {
         "puissance": 36,
-        "abonnement": 68.8175,
+        "abonnement": 68.8075,
         "bleu": {
-          "prixKwhHP": 27.859,
-          "prixKwhHC": 23.161
+          "prixKwhHP": 30.101,
+          "prixKwhHC": 25.775
         }
       }
     ],
@@ -9467,70 +9467,70 @@
   {
     "name": "La Belle Energie - Constance avec producteur EnR - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 15.63,
+        "abonnement": 18.13,
         "bleu": {
           "prixKwhHC": 21.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 19.37,
+        "abonnement": 21.86,
         "bleu": {
           "prixKwhHC": 21.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 23.39,
+        "abonnement": 25.88,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 27.27,
+        "abonnement": 29.76,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 30.9,
+        "abonnement": 33.4,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 34.65,
+        "abonnement": 37.14,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 42.64,
+        "abonnement": 45.14,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 49.97,
+        "abonnement": 52.47,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 57.38,
+        "abonnement": 59.88,
         "bleu": {
           "prixKwhHC": 20.85
         }
@@ -9555,14 +9555,14 @@
   {
     "name": "La Belle Energie - Constance avec producteur EnR - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 19.37,
+        "abonnement": 21.86,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9570,7 +9570,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 23.67,
+        "abonnement": 26.16,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9578,7 +9578,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 27.64,
+        "abonnement": 30.13,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9586,7 +9586,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 31.37,
+        "abonnement": 33.86,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9594,7 +9594,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 35.21,
+        "abonnement": 37.7,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9602,7 +9602,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 43.39,
+        "abonnement": 45.88,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9610,7 +9610,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 50.91,
+        "abonnement": 53.4,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9618,7 +9618,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 58.5,
+        "abonnement": 60.99,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9633,70 +9633,70 @@
   {
     "name": "La Belle Energie - Garance avec producteur EnR - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 17.13,
+        "abonnement": 20.53,
         "bleu": {
           "prixKwhHC": 21.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 20.87,
+        "abonnement": 24.26,
         "bleu": {
           "prixKwhHC": 21.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 24.89,
+        "abonnement": 28.28,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 28.77,
+        "abonnement": 32.16,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 32.4,
+        "abonnement": 35.8,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 36.15,
+        "abonnement": 39.54,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 44.14,
+        "abonnement": 47.54,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 51.47,
+        "abonnement": 54.87,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 58.88,
+        "abonnement": 62.28,
         "bleu": {
           "prixKwhHC": 20.85
         }
@@ -9721,14 +9721,14 @@
   {
     "name": "La Belle Energie - Garance avec producteur EnR - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 20.87,
+        "abonnement": 24.26,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9736,7 +9736,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 25.17,
+        "abonnement": 28.56,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9744,7 +9744,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 29.14,
+        "abonnement": 32.53,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9752,7 +9752,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 32.87,
+        "abonnement": 36.26,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9760,7 +9760,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 36.71,
+        "abonnement": 40.1,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9768,7 +9768,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 44.89,
+        "abonnement": 48.28,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9776,7 +9776,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 52.41,
+        "abonnement": 55.8,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9784,7 +9784,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 60,
+        "abonnement": 63.39,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9799,70 +9799,70 @@
   {
     "name": "La Belle Energie - Prudence avec producteur EnR - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 12.13,
+        "abonnement": 15.73,
         "bleu": {
           "prixKwhHC": 21.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 15.86,
+        "abonnement": 19.46,
         "bleu": {
           "prixKwhHC": 21.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 19.88,
+        "abonnement": 23.48,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 23.76,
+        "abonnement": 27.36,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 27.4,
+        "abonnement": 31,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 31.14,
+        "abonnement": 34.74,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 39.14,
+        "abonnement": 42.74,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 46.47,
+        "abonnement": 50.07,
         "bleu": {
           "prixKwhHC": 20.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 53.88,
+        "abonnement": 57.48,
         "bleu": {
           "prixKwhHC": 20.85
         }
@@ -9887,14 +9887,14 @@
   {
     "name": "La Belle Energie - Prudence avec producteur EnR - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 15.86,
+        "abonnement": 19.46,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9902,7 +9902,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 20.16,
+        "abonnement": 23.76,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9910,7 +9910,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 24.13,
+        "abonnement": 27.73,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9918,7 +9918,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 27.86,
+        "abonnement": 31.46,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9926,7 +9926,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 31.7,
+        "abonnement": 35.3,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9934,7 +9934,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 39.88,
+        "abonnement": 43.48,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9942,7 +9942,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 47.4,
+        "abonnement": 51,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -9950,7 +9950,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 54.99,
+        "abonnement": 58.59,
         "bleu": {
           "prixKwhHP": 22.42,
           "prixKwhHC": 16.89
@@ -10710,7 +10710,7 @@
   {
     "name": "Plenitude - Plenifix 1 an - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-03",
+    "lastUpdate": "2026-12-01",
     "isCommunity": true,
     "subscription_url": "https://www.eniplenitude.fr/offres-electricite",
     "price_url": "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-plenifix-1-an/offre-plenifix_1an_elec.pdf",
@@ -10719,63 +10719,63 @@
         "puissance": 3,
         "abonnement": 14.53,
         "bleu": {
-          "prixKwhHC": 20.006
+          "prixKwhHC": 20.659
         }
       },
       {
         "puissance": 6,
         "abonnement": 18.2625,
         "bleu": {
-          "prixKwhHC": 20.006
+          "prixKwhHC": 20.659
         }
       },
       {
         "puissance": 9,
         "abonnement": 22.28333333,
         "bleu": {
-          "prixKwhHC": 19.85
+          "prixKwhHC": 20.497
         }
       },
       {
         "puissance": 12,
         "abonnement": 26.16083333,
         "bleu": {
-          "prixKwhHC": 19.85
+          "prixKwhHC": 20.497
         }
       },
       {
         "puissance": 15,
         "abonnement": 29.7975,
         "bleu": {
-          "prixKwhHC": 19.85
+          "prixKwhHC": 20.497
         }
       },
       {
         "puissance": 18,
         "abonnement": 33.5425,
         "bleu": {
-          "prixKwhHC": 19.85
+          "prixKwhHC": 20.497
         }
       },
       {
         "puissance": 24,
         "abonnement": 41.53583333,
         "bleu": {
-          "prixKwhHC": 19.85
+          "prixKwhHC": 20.497
         }
       },
       {
         "puissance": 30,
         "abonnement": 48.87,
         "bleu": {
-          "prixKwhHC": 19.85
+          "prixKwhHC": 20.497
         }
       },
       {
         "puissance": 36,
         "abonnement": 56.81,
         "bleu": {
-          "prixKwhHC": 19.85
+          "prixKwhHC": 20.497
         }
       }
     ],
@@ -10798,81 +10798,73 @@
   {
     "name": "Plenitude - Plenifix 1 an - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-03",
+    "lastUpdate": "2026-12-01",
     "isCommunity": true,
     "subscription_url": "https://www.eniplenitude.fr/offres-electricite",
     "price_url": "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-plenifix-1-an/offre-plenifix_1an_elec.pdf",
     "prices": [
       {
-        "puissance": 3,
-        "abonnement": 14.53,
-        "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
-        }
-      },
-      {
         "puissance": 6,
         "abonnement": 18.2625,
         "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
+          "prixKwhHP": 22.133,
+          "prixKwhHC": 16.379
         }
       },
       {
         "puissance": 9,
         "abonnement": 22.28333333,
         "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
+          "prixKwhHP": 22.133,
+          "prixKwhHC": 16.379
         }
       },
       {
         "puissance": 12,
         "abonnement": 26.16083333,
         "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
+          "prixKwhHP": 22.133,
+          "prixKwhHC": 16.379
         }
       },
       {
         "puissance": 15,
         "abonnement": 29.7975,
         "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
+          "prixKwhHP": 22.133,
+          "prixKwhHC": 16.379
         }
       },
       {
         "puissance": 18,
         "abonnement": 33.5425,
         "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
+          "prixKwhHP": 22.133,
+          "prixKwhHC": 16.379
         }
       },
       {
         "puissance": 24,
         "abonnement": 41.53583333,
         "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
+          "prixKwhHP": 22.133,
+          "prixKwhHC": 16.379
         }
       },
       {
         "puissance": 30,
         "abonnement": 48.87,
         "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
+          "prixKwhHP": 22.133,
+          "prixKwhHC": 16.379
         }
       },
       {
         "puissance": 36,
         "abonnement": 56.81,
         "bleu": {
-          "prixKwhHP": 21.422,
-          "prixKwhHC": 15.89
+          "prixKwhHP": 22.133,
+          "prixKwhHC": 16.379
         }
       }
     ],
@@ -11607,72 +11599,72 @@
   {
     "name": "Sélia - Mon Contrat Élec Vert Fixe (Deux-Sèvres) - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-02",
+    "lastUpdate": "2026-11-30",
     "isCommunity": true,
     "subscription_url": "https://www.selia-energies.fr/offre-elec-vert-fixe/",
-    "price_url": "https://www.selia-energies.fr/wp-content/uploads/2026/11/D-R14-SELIA-SU-25-D-Grille-tarifaire-MCE-vert-fixe.pdf",
+    "price_url": "https://www.selia-energies.fr/wp-content/uploads/2026/12/D-R14-SELIA-SU-25-D-Grille-tarifaire-MCE-vert-fixe-30112026.pdf",
     "prices": [
       {
         "puissance": 3,
         "abonnement": 12.13,
         "bleu": {
-          "prixKwhHC": 31.44
+          "prixKwhHC": 30.13
         }
       },
       {
         "puissance": 6,
         "abonnement": 15.86,
         "bleu": {
-          "prixKwhHC": 31.44
+          "prixKwhHC": 30.13
         }
       },
       {
         "puissance": 9,
         "abonnement": 19.88,
         "bleu": {
-          "prixKwhHC": 31.17
+          "prixKwhHC": 29.88
         }
       },
       {
         "puissance": 12,
         "abonnement": 23.76,
         "bleu": {
-          "prixKwhHC": 31.17
+          "prixKwhHC": 29.88
         }
       },
       {
         "puissance": 15,
         "abonnement": 27.4,
         "bleu": {
-          "prixKwhHC": 31.17
+          "prixKwhHC": 29.88
         }
       },
       {
         "puissance": 18,
         "abonnement": 31.14,
         "bleu": {
-          "prixKwhHC": 31.17
+          "prixKwhHC": 29.88
         }
       },
       {
         "puissance": 24,
         "abonnement": 39.14,
         "bleu": {
-          "prixKwhHC": 31.17
+          "prixKwhHC": 29.88
         }
       },
       {
         "puissance": 30,
         "abonnement": 46.47,
         "bleu": {
-          "prixKwhHC": 31.17
+          "prixKwhHC": 29.88
         }
       },
       {
         "puissance": 36,
         "abonnement": 53.88,
         "bleu": {
-          "prixKwhHC": 31.17
+          "prixKwhHC": 29.88
         }
       }
     ],
@@ -11695,73 +11687,73 @@
   {
     "name": "Sélia - Mon Contrat Élec Vert Fixe (Deux-Sèvres) - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-02",
+    "lastUpdate": "2026-11-30",
     "isCommunity": true,
     "subscription_url": "https://www.selia-energies.fr/offre-elec-vert-fixe/",
-    "price_url": "https://www.selia-energies.fr/wp-content/uploads/2026/11/D-R14-SELIA-SU-25-D-Grille-tarifaire-MCE-vert-fixe.pdf",
+    "price_url": "https://www.selia-energies.fr/wp-content/uploads/2026/12/D-R14-SELIA-SU-25-D-Grille-tarifaire-MCE-vert-fixe-30112026.pdf",
     "prices": [
       {
         "puissance": 6,
         "abonnement": 16.05,
         "bleu": {
-          "prixKwhHP": 33.85,
-          "prixKwhHC": 24.44
+          "prixKwhHP": 32.43,
+          "prixKwhHC": 23.46
         }
       },
       {
         "puissance": 9,
         "abonnement": 20.16,
         "bleu": {
-          "prixKwhHP": 33.85,
-          "prixKwhHC": 24.44
+          "prixKwhHP": 32.43,
+          "prixKwhHC": 23.46
         }
       },
       {
         "puissance": 12,
         "abonnement": 24.13,
         "bleu": {
-          "prixKwhHP": 33.85,
-          "prixKwhHC": 24.44
+          "prixKwhHP": 32.43,
+          "prixKwhHC": 23.46
         }
       },
       {
         "puissance": 15,
         "abonnement": 27.86,
         "bleu": {
-          "prixKwhHP": 33.85,
-          "prixKwhHC": 24.44
+          "prixKwhHP": 32.43,
+          "prixKwhHC": 23.46
         }
       },
       {
         "puissance": 18,
         "abonnement": 31.7,
         "bleu": {
-          "prixKwhHP": 33.85,
-          "prixKwhHC": 24.44
+          "prixKwhHP": 32.43,
+          "prixKwhHC": 23.46
         }
       },
       {
         "puissance": 24,
         "abonnement": 39.88,
         "bleu": {
-          "prixKwhHP": 33.85,
-          "prixKwhHC": 24.44
+          "prixKwhHP": 32.43,
+          "prixKwhHC": 23.46
         }
       },
       {
         "puissance": 30,
         "abonnement": 47.4,
         "bleu": {
-          "prixKwhHP": 33.85,
-          "prixKwhHC": 24.44
+          "prixKwhHP": 32.43,
+          "prixKwhHC": 23.46
         }
       },
       {
         "puissance": 36,
         "abonnement": 54.99,
         "bleu": {
-          "prixKwhHP": 33.85,
-          "prixKwhHC": 24.44
+          "prixKwhHP": 32.43,
+          "prixKwhHC": 23.46
         }
       }
     ],
@@ -13554,547 +13546,6 @@
     "specialDays": []
   },
   {
-    "name": "OHM Énergie - Classique - Base",
-    "offer_type": "Marché",
-    "lastUpdate": "2026-08-27",
-    "isCommunity": true,
-    "subscription_url": "https://ohm-energie.com/offre/electricite",
-    "price_url": "https://souscription.ohm-energie.com/documents/public-document/grid-details/elec-classic-hphc-vert",
-    "prices": [
-      {
-        "puissance": 3,
-        "abonnement": 11.04,
-        "bleu": {
-          "prixKwhHC": 20.01
-        }
-      },
-      {
-        "puissance": 4,
-        "abonnement": 13.16,
-        "bleu": {
-          "prixKwhHC": 20.01
-        }
-      },
-      {
-        "puissance": 5,
-        "abonnement": 13.69,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 6,
-        "abonnement": 14.45,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 7,
-        "abonnement": 16.77,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 8,
-        "abonnement": 17.31,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 9,
-        "abonnement": 18.11,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 10,
-        "abonnement": 20.35,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 11,
-        "abonnement": 20.88,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 12,
-        "abonnement": 21.65,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 13,
-        "abonnement": 23.71,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 14,
-        "abonnement": 24.21,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 15,
-        "abonnement": 24.97,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 16,
-        "abonnement": 27.12,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 17,
-        "abonnement": 27.63,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 18,
-        "abonnement": 28.39,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 19,
-        "abonnement": 30.77,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 20,
-        "abonnement": 32.19,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 21,
-        "abonnement": 33.41,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 22,
-        "abonnement": 34.31,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 23,
-        "abonnement": 34.88,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 24,
-        "abonnement": 35.68,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 25,
-        "abonnement": 37.85,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 26,
-        "abonnement": 39.15,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 27,
-        "abonnement": 40.27,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 28,
-        "abonnement": 41.09,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 29,
-        "abonnement": 41.61,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 30,
-        "abonnement": 42.37,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 31,
-        "abonnement": 44.56,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 32,
-        "abonnement": 45.88,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 33,
-        "abonnement": 47.01,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 34,
-        "abonnement": 47.84,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 35,
-        "abonnement": 48.36,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      },
-      {
-        "puissance": 36,
-        "abonnement": 49.13,
-        "bleu": {
-          "prixKwhHC": 21.48
-        }
-      }
-    ],
-    "hc": [
-      {
-        "start": {
-          "hour": 0,
-          "minute": 0
-        },
-        "end": {
-          "hour": 24,
-          "minute": 0
-        }
-      }
-    ],
-    "hasHCCustom": false,
-    "hasSpecialDaysCustom": false,
-    "specialDays": []
-  },
-  {
-    "name": "OHM Énergie - Classique - HP/HC",
-    "offer_type": "Marché",
-    "lastUpdate": "2026-08-27",
-    "isCommunity": true,
-    "subscription_url": "https://ohm-energie.com/offre/electricite",
-    "price_url": "https://souscription.ohm-energie.com/documents/public-document/grid-details/elec-classic-hphc-vert",
-    "prices": [
-      {
-        "puissance": 4,
-        "abonnement": 13.28,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 5,
-        "abonnement": 13.84,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 6,
-        "abonnement": 14.64,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 7,
-        "abonnement": 16.99,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 8,
-        "abonnement": 17.56,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 9,
-        "abonnement": 18.39,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 10,
-        "abonnement": 20.66,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 11,
-        "abonnement": 21.22,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 12,
-        "abonnement": 22.02,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 13,
-        "abonnement": 24.11,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 14,
-        "abonnement": 24.64,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 15,
-        "abonnement": 25.44,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 16,
-        "abonnement": 27.62,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 17,
-        "abonnement": 28.16,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 18,
-        "abonnement": 28.95,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 19,
-        "abonnement": 31.36,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 20,
-        "abonnement": 32.81,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 21,
-        "abonnement": 34.06,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 22,
-        "abonnement": 34.99,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 23,
-        "abonnement": 35.6,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 24,
-        "abonnement": 36.42,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 25,
-        "abonnement": 38.62,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 26,
-        "abonnement": 39.96,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 27,
-        "abonnement": 41.11,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 28,
-        "abonnement": 41.96,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 29,
-        "abonnement": 42.51,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 30,
-        "abonnement": 43.3,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 31,
-        "abonnement": 45.53,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 32,
-        "abonnement": 46.88,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 33,
-        "abonnement": 48.04,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 34,
-        "abonnement": 48.89,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 35,
-        "abonnement": 49.45,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      },
-      {
-        "puissance": 36,
-        "abonnement": 50.25,
-        "bleu": {
-          "prixKwhHP": 23.02,
-          "prixKwhHC": 16.99
-        }
-      }
-    ],
-    "hc": [],
-    "hasHCCustom": true,
-    "hasSpecialDaysCustom": false,
-    "specialDays": []
-  },
-  {
     "name": "Énergie d’ici - Énergie Bleue - Base (CU4)",
     "offer_type": "Marché",
     "lastUpdate": "2026-08-01",
@@ -15058,7 +14509,10 @@
           "2026/03/16",
           "2026/03/17",
           "2026/03/25",
-          "2026/03/26"
+          "2026/03/26",
+          "2026/11/30",
+          "2026/12/07",
+          "2026/12/08"
         ]
       }
     ]
@@ -17257,70 +16711,70 @@
   {
     "name": "La Belle Energie - Prudence - Région ou filière (après 6 mois) - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 13.13,
+        "abonnement": 16.73,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 16.86,
+        "abonnement": 20.46,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 20.88,
+        "abonnement": 24.48,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 24.76,
+        "abonnement": 28.36,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 28.4,
+        "abonnement": 32,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 32.14,
+        "abonnement": 35.74,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 40.14,
+        "abonnement": 43.74,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 47.47,
+        "abonnement": 51.07,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 54.88,
+        "abonnement": 58.48,
         "bleu": {
           "prixKwhHC": 19.85
         }
@@ -17345,14 +16799,14 @@
   {
     "name": "La Belle Energie - Prudence - Région ou filière (après 6 mois) - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 16.86,
+        "abonnement": 20.46,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17360,7 +16814,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 21.16,
+        "abonnement": 24.76,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17368,7 +16822,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 25.13,
+        "abonnement": 28.73,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17376,7 +16830,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 28.86,
+        "abonnement": 32.46,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17384,7 +16838,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 32.7,
+        "abonnement": 36.3,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17392,7 +16846,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 40.88,
+        "abonnement": 44.48,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17400,7 +16854,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 48.4,
+        "abonnement": 52,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17408,7 +16862,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 55.99,
+        "abonnement": 59.59,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17423,70 +16877,70 @@
   {
     "name": "La Belle Energie - Constance - Région ou filière (après 6 mois) - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 16.63,
+        "abonnement": 19.13,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 20.37,
+        "abonnement": 22.86,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 24.39,
+        "abonnement": 26.88,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 28.27,
+        "abonnement": 30.76,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 31.9,
+        "abonnement": 34.4,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 35.65,
+        "abonnement": 38.14,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 43.64,
+        "abonnement": 46.14,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 50.97,
+        "abonnement": 53.47,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 58.38,
+        "abonnement": 60.88,
         "bleu": {
           "prixKwhHC": 19.85
         }
@@ -17511,14 +16965,14 @@
   {
     "name": "La Belle Energie - Constance - Région ou filière (après 6 mois) - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 20.37,
+        "abonnement": 22.86,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17526,7 +16980,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 24.67,
+        "abonnement": 27.16,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17534,7 +16988,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 28.64,
+        "abonnement": 31.13,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17542,7 +16996,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 32.37,
+        "abonnement": 34.86,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17550,7 +17004,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 36.21,
+        "abonnement": 38.7,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17558,7 +17012,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 44.39,
+        "abonnement": 46.88,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17566,7 +17020,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 51.91,
+        "abonnement": 54.4,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17574,7 +17028,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 59.5,
+        "abonnement": 61.99,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17589,70 +17043,70 @@
   {
     "name": "La Belle Energie - Garance - Région ou filière (après 6 mois) - Base",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 3,
-        "abonnement": 18.13,
+        "abonnement": 21.53,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 6,
-        "abonnement": 21.87,
+        "abonnement": 25.26,
         "bleu": {
           "prixKwhHC": 20.01
         }
       },
       {
         "puissance": 9,
-        "abonnement": 25.89,
+        "abonnement": 29.28,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 12,
-        "abonnement": 29.77,
+        "abonnement": 33.16,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 15,
-        "abonnement": 33.4,
+        "abonnement": 36.8,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 18,
-        "abonnement": 37.15,
+        "abonnement": 40.54,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 24,
-        "abonnement": 45.14,
+        "abonnement": 48.54,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 30,
-        "abonnement": 52.47,
+        "abonnement": 55.87,
         "bleu": {
           "prixKwhHC": 19.85
         }
       },
       {
         "puissance": 36,
-        "abonnement": 59.88,
+        "abonnement": 63.28,
         "bleu": {
           "prixKwhHC": 19.85
         }
@@ -17677,14 +17131,14 @@
   {
     "name": "La Belle Energie - Garance - Région ou filière (après 6 mois) - HP/HC",
     "offer_type": "Marché",
-    "lastUpdate": "2026-11-01",
+    "lastUpdate": "2026-11-24",
     "isCommunity": true,
     "subscription_url": "https://labellenergie.fr/offre-electricite-verte/",
     "price_url": "https://labellenergie.fr/pdf/grille-tarifaire-la-bellenergie-particuliers.pdf",
     "prices": [
       {
         "puissance": 6,
-        "abonnement": 21.87,
+        "abonnement": 25.26,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17692,7 +17146,7 @@
       },
       {
         "puissance": 9,
-        "abonnement": 26.17,
+        "abonnement": 29.56,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17700,7 +17154,7 @@
       },
       {
         "puissance": 12,
-        "abonnement": 30.14,
+        "abonnement": 33.53,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17708,7 +17162,7 @@
       },
       {
         "puissance": 15,
-        "abonnement": 33.87,
+        "abonnement": 37.26,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17716,7 +17170,7 @@
       },
       {
         "puissance": 18,
-        "abonnement": 37.71,
+        "abonnement": 41.1,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17724,7 +17178,7 @@
       },
       {
         "puissance": 24,
-        "abonnement": 45.89,
+        "abonnement": 49.28,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17732,7 +17186,7 @@
       },
       {
         "puissance": 30,
-        "abonnement": 53.41,
+        "abonnement": 56.8,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89
@@ -17740,7 +17194,7 @@
       },
       {
         "puissance": 36,
-        "abonnement": 61,
+        "abonnement": 64.39,
         "bleu": {
           "prixKwhHP": 21.42,
           "prixKwhHC": 15.89

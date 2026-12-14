@@ -6,17 +6,19 @@ import { tarifSlug } from '../../scripts/utils/tarifMeta.js';
 const STATUS_LABELS = {
     'up-to-date': 'A JOUR',
     'modified': 'MODIFIE',
+    'deferred': 'GRILLE A VENIR',
     'no-change': 'GRILLE CHANGEE, VALEURS IDENTIQUES',
     'unsupported': 'SOURCE NON GEREE',
     'no-parser': 'PARSER MANQUANT',
     'offer-missing': 'OFFRE INTROUVABLE',
+    'grid-missing': 'GRILLE INTROUVABLE',
     'patch-failed': 'VALEUR INTROUVABLE (patch refuse)',
     'manual': 'INTERVENTION MANUELLE REQUISE',
     'network-error': 'ERREUR RESEAU',
     'parse-error': 'ERREUR PARSING',
 };
 
-const ERROR_STATUSES = new Set(['offer-missing', 'patch-failed', 'network-error', 'parse-error', 'manual']);
+const ERROR_STATUSES = new Set(['offer-missing', 'grid-missing', 'patch-failed', 'network-error', 'parse-error', 'manual']);
 
 export function makeReport() {
     const entries = [];

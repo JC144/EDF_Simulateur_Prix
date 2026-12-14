@@ -2021,37 +2021,6 @@
       "HC"
     ]
   },
-  "OHM Énergie - Classique - Base": {
-    "types": {
-      "bleu": {
-        "day": null,
-        "bands": {
-          "HP": "bleu",
-          "HC": "bleu"
-        }
-      }
-    },
-    "dayOrder": [],
-    "bandOrder": [
-      "bleu"
-    ]
-  },
-  "OHM Énergie - Classique - HP/HC": {
-    "types": {
-      "bleu": {
-        "day": null,
-        "bands": {
-          "HP": "HP",
-          "HC": "HC"
-        }
-      }
-    },
-    "dayOrder": [],
-    "bandOrder": [
-      "HP",
-      "HC"
-    ]
-  },
   "Énergie d’ici - Énergie Bleue - Base (CU4)": {
     "types": {
       "hiver": {
