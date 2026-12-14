@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="robots" content="noindex">
+    <title>404 – Page introuvable | Comparateur d'abonnements d'électricité</title>
+
+    <!-- GitHub Pages conserve l’URL demandée, y compris dans les sous-dossiers. -->
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <nav class="site-nav">
+        <div class="shell site-nav-inner">
+            <a href="/" class="site-nav-brand">
+                <picture>
+                    <source srcset="/img/logo.webp" type="image/webp">
+                    <img src="/img/logo.png" width="32" height="32" alt="">
+                </picture>
+                <span>Comparateur d'abonnements d'électricité</span>
+            </a>
+            <div class="site-nav-links">
+                <a href="/#fonctionnement">Comment ça marche</a>
+                <a href="/#faq">Questions fréquentes</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero d-flex flex-grow-1 align-items-center text-center">
+        <div class="shell py-4 py-sm-5">
+            <svg class="d-block mx-auto mb-4" width="540" style="max-width: 100%" viewBox="0 0 560 220"
+                aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="bleu" x2="0" y2="1">
+                        <stop stop-color="#418dff"/>
+                        <stop offset="1" stop-color="#0d6efd"/>
+                    </linearGradient>
+                    <path id="quatre" d="M157 29 96 113H184 M160 86V149"
+                        fill="none" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+                </defs>
+
+                <!-- Le câble passe derrière le second 4. -->
+                <path d="M379 194 C442 228 528 179 527 121 C526 76 483 89 489 120 Q493 142 462 113"
+                    fill="none" stroke="#17396e" stroke-width="9" stroke-linecap="round"/>
+                <g stroke="#084298" transform="translate(0 6)">
+                    <use href="#quatre"/>
+                    <use href="#quatre" x="278"/>
+                </g>
+                <g stroke="url(#bleu)">
+                    <use href="#quatre"/>
+                    <use href="#quatre" x="278"/>
+                </g>
+
+                <!-- Prise murale à la place du zéro. -->
+                <circle cx="280" cy="96" r="70" fill="#084298"/>
+                <circle cx="280" cy="90" r="70" fill="url(#bleu)"/>
+                <circle cx="280" cy="90" r="51" fill="#b6d4fe"/>
+                <circle cx="280" cy="94" r="47" fill="#fff"/>
+                <g fill="#17396e">
+                    <circle cx="259" cy="99" r="8"/>
+                    <circle cx="301" cy="99" r="8"/>
+                </g>
+                <circle cx="280" cy="69" r="6" fill="#90add8"/>
+                <circle cx="280" cy="66" r="5" fill="#dbe9ff"/>
+
+                <!-- Fiche débranchée. -->
+                <g transform="translate(330 166) rotate(29)">
+                    <path d="M0 -10H24 M0 10H24" stroke="#17396e" stroke-width="6" stroke-linecap="round"/>
+                    <rect x="51" y="-10" width="16" height="20" rx="5" fill="#17396e"/>
+                    <path d="M21 -20H36Q56 -20 56 0T36 20H21Z" fill="#0d6efd"/>
+                    <path d="M22 -21V21" stroke="#084298" stroke-width="9" stroke-linecap="round"/>
+                    <path d="M36 -8V8 M44 -5V5" stroke="#b6d4fe" stroke-width="4" stroke-linecap="round"/>
+                </g>
+            </svg>
+
+            <h1><span class="visually-hidden">Erreur 404 – </span>Page introuvable</h1>
+            <p class="hero-lead mx-auto" style="text-wrap: balance">
+                Ce tarif n'existe plus.
+            </p>
+            <div class="d-grid d-sm-flex justify-content-center gap-3">
+                <a class="btn btn-success tarif-cta-btn px-4 py-3" href="/#simulateur">
+                    Lancer une simulation
+                    <svg class="icon ms-2" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M2 10H18M11 3L18 10 11 17" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a class="btn btn-light border rounded-3 px-4 py-3" href="/#tarifs-suivis">Voir les tarifs suivis</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="band-dark tarif-footer">
+        <div class="shell about-links-row justify-content-center justify-content-sm-between py-4">
+            <a href="/mentions-legales.html">Mentions légales et confidentialité</a>
+            <a href="https://github.com/JC144/EDF_Simulateur_Prix/issues" rel="noopener">Signaler un lien cassé sur GitHub</a>
+        </div>
+    </footer>
+</body>
+
+</html>
