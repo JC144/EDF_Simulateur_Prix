@@ -140,14 +140,15 @@ Deux générateurs produisent du HTML statique à partir des `defineTarif` ;
 leur sortie est **committée** (site sans build) et ne dépend que des données :
 
 - `tools/gen-tarifs-section.mjs` : section « Tarifs suivis » d'`index.html`
-  (entre `<!-- TARIFS-LIST:BEGIN/END -->`), un lien « détails de l'offre » par tarif.
+  (entre `<!-- TARIFS-LIST:BEGIN/END -->`), avec un lien « Détails de l'offre [nom de l'offre] » par tarif.
 - `tools/gen-tarif-pages.mjs` : une page standardisée par tarif,
   `tarifs/<slug>.html` (slug dérivé du `name`, cf. `scripts/utils/tarifMeta.js`) :
   date de la grille, lien vers l'offre (`subscription_url`) et vers la grille
   officielle (`price_url`, « (PDF) » si le registre reconnaît une grille PDF), abonnement par
   puissance, prix du kWh (un tableau par groupe de puissances quand il y a des
   `priceOverrides`), heures creuses, règle des types de jour (formule pour les
-  tarifs spot). Met aussi à jour `sitemap.xml` entre `<!-- TARIF-PAGES:BEGIN/END -->`
+  tarifs spot). Chaque fiche propose des liens vers les autres offres du même
+  fournisseur lorsqu'il y en a. Le générateur met aussi à jour `sitemap.xml` entre `<!-- TARIF-PAGES:BEGIN/END -->`
   et supprime les pages générées dont le tarif a disparu.
 
 ```powershell

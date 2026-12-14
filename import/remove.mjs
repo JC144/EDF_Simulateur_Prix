@@ -13,7 +13,8 @@ import { providerFor } from './lib/registry.mjs';
 import { fixtureSlug } from './lib/fixtures.mjs';
 import { cacheBasename } from './lib/download.mjs';
 import { generateCatalogue, renderIndex } from './tools/gen-tarifs-section.mjs';
-import { GENERATED_MARK, renderSitemap } from './tools/gen-tarif-pages.mjs';
+import { buildGrilles, GENERATED_MARK, renderPage, renderSitemap } from './tools/gen-tarif-pages.mjs';
+import { priceSnapshot, syncHistory } from './lib/grille-history.mjs';
 import { tarifSlug } from '../scripts/utils/tarifMeta.js';
 
 const usage = `node import/remove.mjs (--tarif "Nom exact ou slug" | --provider dossier) [--dry-run | --apply]
@@ -102,6 +103,19 @@ function planSite(plan, removed, kept) {
         }
         plan.remove(`tarifs/historique/${slug}.json`);
         plan.remove(`tests/tarifs/${slug}.test.mjs`);
+    }
+    // Régénérer les liens entre les fiches du fournisseur sans écrire pendant l'aperçu.
+    const siblings = kept.filter(d => providerOf(d) === providerOf(removed[0]));
+    if (siblings.length) {
+        const grilles = buildGrilles(siblings);
+        for (const g of grilles) {
+            const file = `tarifs/${g.slug}.html`;
+            plan.edit(file, html => {
+                if (!html.includes(GENERATED_MARK)) throw new Error('Page de tarif éditée à la main : ' + file);
+                const { versions } = syncHistory(absolute('tarifs'), g.slug, priceSnapshot(g), { check: true });
+                return renderPage(g, versions, grilles);
+            });
+        }
     }
     plan.edit('index.html', html => renderIndex(html, kept));
     plan.edit('scripts/tarifs-catalogue.js', () => generateCatalogue(kept));

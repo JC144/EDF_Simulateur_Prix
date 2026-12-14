@@ -451,7 +451,23 @@ function renderCta(g, ind) {
     ];
 }
 
-export function renderPage(g, versions = [priceSnapshot(g)]) {
+function renderRelatedOffers(g, grilles, ind) {
+    const others = grilles
+        .filter(other => other.provider === g.provider && other.slug !== g.slug)
+        .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+    if (!others.length) return [];
+    return [
+        '',
+        `${ind}<section class="tarif-section" aria-labelledby="autres-offres">`,
+        `${ind}    <h2 id="autres-offres">Autres offres du même fournisseur</h2>`,
+        `${ind}    <ul class="tarifs-grid list-unstyled">`,
+        ...others.map(other => `${ind}        <li><a href="${other.slug}.html">${escapeHtml(displayName(other))}</a></li>`),
+        `${ind}    </ul>`,
+        `${ind}</section>`,
+    ];
+}
+
+export function renderPage(g, versions = [priceSnapshot(g)], grilles = []) {
     const I = '    ';
     const M = I + I; // enfants de <main>
     const S = M + I; // enfants de <section>
@@ -580,6 +596,7 @@ export function renderPage(g, versions = [priceSnapshot(g)]) {
         `${M}<p class="tarif-footer-cta"><a class="btn btn-success tarif-cta-btn" href="${SIMULATOR_HREF}">`
             + `Simuler cette offre avec ma consommation Linky${ARROW_ICON}</a></p>`,
         ...(versions.length > 1 ? [`${M}</div>`] : []),
+        ...renderRelatedOffers(g, grilles, M),
         `${I}</main>`,
         '',
         `${I}<footer class="band-dark tarif-footer">`,
@@ -623,18 +640,21 @@ export function renderSitemap(sitemap, grilles) {
 //  Orchestration                                                     //
 // ------------------------------------------------------------------ //
 
-// -> { changes: [{ path, status }], warnings: [string] }
-export function run({ check = false } = {}) {
-    const defs = listTarifDefs();
+export function buildGrilles(defs, warnings = []) {
     const { abonnements, calendars } = loadBuiltTarifs();
     const built = new Map(abonnements.map(a => [a.name, a]));
-    const warnings = [];
 
-    const grilles = defs.map(def => {
+    return defs.map(def => {
         const abo = built.get(def.name);
         if (!abo) throw new Error(`${def.name} (${def.file}) n'est pas chargé par l'application : déclarer le script dans scripts/tarifs-manifest.js avant de générer sa page.`);
         return buildGrille(def, abo.display, calendars, warnings);
     });
+}
+
+// -> { changes: [{ path, status }], warnings: [string] }
+export function run({ check = false } = {}) {
+    const warnings = [];
+    const grilles = buildGrilles(listTarifDefs(), warnings);
     const bySlug = new Map();
     for (const g of grilles) {
         if (bySlug.has(g.slug)) throw new Error(`Slug « ${g.slug} » partagé par « ${bySlug.get(g.slug).name} » et « ${g.name} » : renommer l'un des tarifs.`);
@@ -654,7 +674,7 @@ export function run({ check = false } = {}) {
     const dir = path.join(REPO_ROOT, PAGES_DIR);
     for (const g of grilles) {
         const history = syncHistory(dir, g.slug, priceSnapshot(g), { check });
-        changes.push(history.change, syncFile(path.join(dir, `${g.slug}.html`), renderPage(g, history.versions), { check }));
+        changes.push(history.change, syncFile(path.join(dir, `${g.slug}.html`), renderPage(g, history.versions, grilles), { check }));
     }
 
     // Pages orphelines (tarif retiré ou renommé) : seulement les pages générées.

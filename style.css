@@ -665,28 +665,23 @@ a.pill:hover {
 }
 
 .tarifs-offer {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 16px;
   padding: 10px 14px;
   background: var(--surface);
   border: 1px solid var(--border-soft);
   border-radius: 9px;
-}
-
-.tarifs-offer-name {
-  font-size: 14px;
-  min-width: 0;
-}
-
-.tarifs-offer-meta {
-  color: var(--muted);
+  overflow-wrap: anywhere;
 }
 
 .tarifs-offer > a {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+.tarifs-offer-meta {
+  display: block;
   font-size: 13px;
-  white-space: nowrap;
+  color: var(--ink-3);
 }
 
 /* ============================================================

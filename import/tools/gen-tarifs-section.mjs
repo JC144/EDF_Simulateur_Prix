@@ -17,7 +17,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { listAppScripts, listTarifDefs, REPO_ROOT } from '../lib/tarif-defs.mjs';
 import {
-    escapeHtml, formatDate, providerOf, offerLabel, replaceBetweenMarkers, syncFile, reportChanges, COMMUNITY_NOTE,
+    escapeHtml, formatDate, providerOf, replaceBetweenMarkers, syncFile, reportChanges, COMMUNITY_NOTE,
 } from '../lib/site-gen.mjs';
 import { tarifPagePath } from '../../scripts/utils/tarifMeta.js';
 
@@ -28,24 +28,21 @@ const GROUP = INDENT + '        '; // <div class="tarifs-group"> (sous .tarifs-g
 const GROUP_BODY = GROUP + '    '; // h3, note, .tarifs-grid
 const OFFER = GROUP_BODY + '    '; // <div class="tarifs-offer">
 
-// Carte d'offre : nom en gras, type + date de grille en méta grise, lien
-// (interne) vers la page de grille à droite.
-function renderOffer(def, provider) {
-    const label = escapeHtml(offerLabel(def, provider));
+// Le nom complet dans le lien distingue les offres homonymes des fournisseurs.
+function renderOffer(def) {
     const type = def.offer_type === 'TRV' ? 'Tarif réglementé' : 'Offre de marché';
     const grille = `grille du ${formatDate(def.lastUpdate)}`;
     return [
         `${OFFER}<div class="tarifs-offer">`,
-        `${OFFER}    <span class="tarifs-offer-name"><strong>${label}</strong>`,
-        `${OFFER}        <span class="tarifs-offer-meta">${type} — ${grille}</span></span>`,
-        `${OFFER}    <a href="${escapeHtml(tarifPagePath(def.name))}">détails de l’offre</a>`,
+        `${OFFER}    <a href="${escapeHtml(tarifPagePath(def.name))}">Détails de l'offre ${escapeHtml(def.name)}</a>`,
+        `${OFFER}    <span class="tarifs-offer-meta">${type} — ${grille}</span>`,
         `${OFFER}</div>`,
     ];
 }
 
 // Groupe (un fournisseur officiel ou le bloc communautaire) : h3 sous le h2 de
 // la section, encart d'avertissement optionnel, puis grille de cartes.
-function renderGroup(title, defs, provider, note) {
+function renderGroup(title, defs, note) {
     const lines = [
         `${GROUP}<div class="tarifs-group">`,
         `${GROUP_BODY}<h3>${escapeHtml(title)}</h3>`,
@@ -53,7 +50,7 @@ function renderGroup(title, defs, provider, note) {
     if (note) lines.push(`${GROUP_BODY}<p class="tarifs-note">${note}</p>`);
     lines.push(`${GROUP_BODY}<div class="tarifs-grid">`);
     for (const def of [...defs].sort((a, b) => a.name.localeCompare(b.name, 'fr'))) {
-        lines.push(...renderOffer(def, provider));
+        lines.push(...renderOffer(def));
     }
     lines.push(`${GROUP_BODY}</div>`);
     lines.push(`${GROUP}</div>`);
@@ -90,10 +87,10 @@ function generate(defs) {
     lines.push(`${INDENT}<div id="tarifsDetail" class="collapse">`);
     lines.push(`${INDENT}    <div class="tarifs-groups">`);
     for (const provider of providers) {
-        lines.push(...renderGroup(provider, byProvider.get(provider), provider, null));
+        lines.push(...renderGroup(provider, byProvider.get(provider)));
     }
     if (community.length) {
-        lines.push(...renderGroup('Tarifs communautaires', community, null, COMMUNITY_NOTE));
+        lines.push(...renderGroup('Tarifs communautaires', community, COMMUNITY_NOTE));
     }
     lines.push(`${INDENT}    </div>`);
     lines.push(`${INDENT}</div>`);

@@ -11,7 +11,7 @@ import { REPO_ROOT } from '../lib/tarif-defs.mjs';
 import {
     formatMonths, formatIntervals, buildGrille, renderPage, pageTitle, pageDescription, run as runPages,
 } from '../tools/gen-tarif-pages.mjs';
-import { run as runSection } from '../tools/gen-tarifs-section.mjs';
+import { renderIndex, run as runSection } from '../tools/gen-tarifs-section.mjs';
 
 // Construit les abonnements avec la vraie librairie defineTarif (display,
 // validation) à partir de définitions inline.
@@ -238,6 +238,37 @@ test('renderPage : métadonnées, liens conditionnels, échappement, déterminis
     } }));
     assert.match(expired, /data-subscription-end="2026-12-01" data-end-inclusive="false" hidden/);
     assert.match(expired, /Souscription close pour cette grille/);
+});
+
+test('renderIndex : chaque lien nomme son offre, y compris les offres communautaires', () => {
+    const html = renderIndex('<!-- TARIFS-LIST:BEGIN --><!-- TARIFS-LIST:END -->', [
+        { ...META, file: 'scripts/tarifs/edf/x.js', name: 'EDF - Tempo' },
+        { ...META, file: 'scripts/tarifs/mint/x.js', name: 'Mint Énergie - Classic & Green', isCommunity: true },
+    ]);
+    assert.ok(html.includes(`<a href="tarifs/edf-tempo.html">Détails de l'offre EDF - Tempo</a>`));
+    assert.ok(html.includes(`<a href="tarifs/mint-energie-classic-green.html">Détails de l'offre Mint Énergie - Classic &amp; Green</a>`));
+});
+
+test('renderPage : autres offres du même fournisseur, triées, sans lien vers soi', () => {
+    const g = grilleOf({
+        ...META, file: 'scripts/tarifs/enercoop/x.js', name: 'Enercoop - Base',
+        subscriptions: SUBS, dayTypes: { bleu: { price: 19.85 } },
+        dayRule: { type: 'constant', dayType: 'bleu' },
+    });
+    const other = { provider: 'EDF', name: 'EDF - Tempo', slug: 'edf-tempo' };
+    const grilles = [
+        { provider: g.provider, name: 'Enercoop - Nuit & week-end', slug: 'enercoop-nuit-week-end', isCommunity: true },
+        other, g,
+        { provider: g.provider, name: 'Enercoop - Heures creuses', slug: 'enercoop-heures-creuses' },
+    ];
+    const html = renderPage(g, undefined, grilles);
+    assert.match(html, /Autres offres du même fournisseur/);
+    const section = html.split('id="autres-offres"')[1].split('</section>')[0];
+    assert.deepEqual([...section.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map(m => m.slice(1)), [
+        ['enercoop-heures-creuses.html', 'Enercoop – Heures creuses'],
+        ['enercoop-nuit-week-end.html', 'Enercoop – Nuit &amp; week-end'],
+    ]);
+    assert.doesNotMatch(renderPage(g, undefined, [g, other]), /Autres offres du même fournisseur/);
 });
 
 test('pageTitle / pageDescription : modèle, année de la grille, repli sous les limites', () => {

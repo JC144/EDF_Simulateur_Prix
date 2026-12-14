@@ -62,6 +62,7 @@ test('suppression en aperçu, puis par tarif et par fournisseur sur un dépôt i
 
     const before = read(file);
     assert.match(ok('remove.mjs', '--tarif', a, '--dry-run'), /alpiq-a\.html/);
+    assert.match(read('tarifs/alpiq-b.html'), /href="alpiq-a\.html"/);
     for (const args of [[], ['--provider', '../'], ['--tarif', 'Alpiq'], ['--provider', 'edf', '--tarif', a],
         ['--tarif', a, '--tarif', b], ['--tarif', a, '--apply', '--dry-run']]) {
         assert.notEqual(run('remove.mjs', ...args).status, 0);
@@ -75,6 +76,7 @@ test('suppression en aperçu, puis par tarif et par fournisseur sur un dépôt i
 
     ok('remove.mjs', '--tarif', 'alpiq-a', '--apply');
     assert.equal(read(file), sibling);
+    assert.doesNotMatch(read('tarifs/alpiq-b.html'), /alpiq-a\.html|Autres offres du même fournisseur/);
     assert.ok(read('scripts/tarifs-manifest.js').includes(file));
     for (const f of ['tarifs/alpiq-a.html', 'tarifs/historique/alpiq-a.json', 'tests/tarifs/alpiq-a.test.mjs']) {
         assert.equal(exists(f), false, f);
